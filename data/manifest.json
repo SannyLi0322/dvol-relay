@@ -1,18 +1,18 @@
 {
- "asof": "2026-11-29T01:21:28.144928+00:00",
+ "asof": "2026-11-29T07:23:29.323625+00:00",
  "source": "https://www.deribit.com/api/v2/public/get_volatility_index_data",
  "series": {
   "ETH": {
    "rows": 1000,
    "first": "2024-03-05",
    "last": "2026-11-29",
-   "last_close": 66.66
+   "last_close": 66.3
   },
   "BTC": {
    "rows": 1000,
    "first": "2024-03-05",
    "last": "2026-11-29",
-   "last_close": 54.75
+   "last_close": 54.6
   }
  }
 }
